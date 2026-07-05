@@ -200,6 +200,7 @@ Primenjeni dizajn paternji:
 
 - GitHub: [@dj-popovic](https://github.com/dj-popovic)
 - Email: dj.popovic5503@gmail.com
+- LinkedIn: [Đorđe Popović](https://www.linkedin.com/in/djordje-popovic-dev/)
 
 
 ## Licenca
