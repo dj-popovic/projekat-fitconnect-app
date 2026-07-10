@@ -1,4 +1,4 @@
-# FitConnect — Online Personalni Trener
+# FitConnect - Online Personalni Trener
 
 Desktop aplikacija za komunikaciju izmedju klijenata i personalnih trenera. Omogucava kreiranje i pracenje personalizovanih treninga, dvosmerenu komunikaciju i sistem ocenjivanja.
 
@@ -64,15 +64,15 @@ Aplikacija omogucava korisnicima da:
 ![Maven](https://img.shields.io/badge/Maven-3.8+-red)
 
 ### Desktop
-- **Java 17 LTS** — osnovni programski jezik
-- **JavaFX 21** — graficki korisnicki interfejs
-- **CSS** — stilizacija komponenti
+- **Java 17 LTS** - osnovni programski jezik
+- **JavaFX 21** - graficki korisnicki interfejs
+- **CSS** - stilizacija komponenti
 
 ### Build & Zavisnosti
-- **Maven** — upravljanje zavisnostima i pokretanje aplikacije
+- **Maven** - upravljanje zavisnostima i pokretanje aplikacije
 
 ### Skladistenje
-- **In-Memory (ArrayList)** — podaci se cuvaju u memoriji tokom rada aplikacije
+- **In-Memory (ArrayList)** - podaci se cuvaju u memoriji tokom rada aplikacije
 
 
 ## Struktura Projekta
@@ -133,7 +133,7 @@ trener-app/
 ## Pokretanje
 
 ### Preduslovi
-- Java 17 LTS — preporuceno: [Eclipse Temurin](https://adoptium.net)
+- Java 17 LTS - preporuceno: [Eclipse Temurin](https://adoptium.net)
 - IntelliJ IDEA Community Edition (preporuceno) ili Maven 3.8+
 
 ### Korak po Korak
@@ -191,9 +191,9 @@ Model (domenski entiteti i enumeracije)
 ```
 
 Primenjeni dizajn paternji:
-- **Singleton** — `DataStore` postoji kao jedna instanca tokom celog zivotnog veka aplikacije
-- **MVC** — Model je potpuno odvojen od prikaza
-- **Service Layer** — View klase ne pristupaju repozitorijumu direktno
+- **Singleton** - `DataStore` postoji kao jedna instanca tokom celog zivotnog veka aplikacije
+- **MVC** - Model je potpuno odvojen od prikaza
+- **Service Layer** - View klase ne pristupaju repozitorijumu direktno
 
 
 ## Autor
